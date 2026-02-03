@@ -13,7 +13,7 @@ Aquí se debe incluir un resumen del software propuesto y explicar cómo este da
 |------|----------------------|------|-----|
 | Mariana Carrasquilla | mcarrasqub@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
 | David García | dgarciaz1@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
-| Juan Manuel Gallo | mcarrasqub@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
+| Juan Manuel Gallo | jmgallol@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
 | Samuel Llano | mcarrasqub@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
 
 ---
