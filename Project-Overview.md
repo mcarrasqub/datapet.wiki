@@ -1,5 +1,5 @@
 
-##1 Generalidades del Proyecto
+## 1. Generalidades del Proyecto
 
 ### 1.1 Descripción del problema y su solución software
 Breve descripción del problema que se intenta resolver, acorde a los retos planteados durante la clase.  
