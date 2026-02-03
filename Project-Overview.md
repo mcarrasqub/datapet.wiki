@@ -7,14 +7,14 @@ Aquí se debe incluir un resumen del software propuesto y explicar cómo este da
 
 ---
 
-### 1.2 Personas y roles del proyecto
-Tabla que lista los integrantes del equipo, su correo institucional, una foto y el rol que desempeñan dentro del proyecto.
+### 1.2 Project members and Roles
 
-**Ejemplo:**
-
-| Nombre | Correo institucional | Foto | Rol |
+| Name | Email | Photo | Rol |
 |------|----------------------|------|-----|
-| Nombre Apellido | usuario@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
+| Mariana Carrasquilla | mcarrasqub@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
+| David García | dgarciaz1@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
+| Juan Manuel Gallo | mcarrasqub@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
+| Samuel Llano | mcarrasqub@eafit.edu.co | ![](ruta/imagen.png) | Rol en el proyecto |
 
 ---
 
