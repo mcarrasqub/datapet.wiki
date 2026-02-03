@@ -1,5 +1,5 @@
 
-## Generalidades del Proyecto
+##1 Generalidades del Proyecto
 
 ### 1.1 Descripción del problema y su solución software
 Breve descripción del problema que se intenta resolver, acorde a los retos planteados durante la clase.  
@@ -46,3 +46,25 @@ Lista de conceptos, términos o expresiones específicas del problema que requie
 **Ejemplo:**
 - **Usuario final:** Persona que utiliza el sistema para cumplir un objetivo específico.
 - **Administrador:** Usuario con permisos avanzados para gestionar la platafor
+
+## 2. Needs Determination
+
+### 2.1 Functional Requirements
+
+Techniques for Requirements Elicitation must be used in order to identify the main functional requirements of the project.
+
+The entire process must be documented, including:
+- Techniques used  
+- Participants involved  
+- Date when the activities were carried out  
+
+Additionally, supporting evidence of the process must be attached.
+
+### 2.2 Competitor Analysis
+
+At least three applications with functionalities similar to those planned for implementation in the project must be identified.
+
+For each identified application, the following information must be provided:
+- The company that offers the application  
+- Its cost  
+- A brief description of the factor that differentiates the proposed solution from the existing one
