@@ -145,34 +145,34 @@ In this way, the system does not replace the existing ERP, but rather extends it
 
 ### 1.5 Glossary of Terms
 
-## ## ERP (Enterprise Resource Planning):
+### ERP (Enterprise Resource Planning):
 A software system that integrates and automates the operational, administrative, and clinical processes of an organization within a single platform.
 
-## ## OKVet:
+### OKVet:
 The veterinary ERP system currently used by AN Exóticos, which serves as the primary system for managing and storing clinical and administrative information.
 
-## ## Medical Record:
+### Medical Record:
 An electronic record that stores, in a structured manner, all medical information related to a pet over time.
 
-## ## User Roles:
+### User Roles:
 A set of permissions and access levels assigned to different types of users within the system, determining which functionalities and information each user can access based on their responsibilities.
 
-## ## Automated Reminders:
+### Automated Reminders:
 Scheduled notifications for appointments, vaccinations, and check-ups. These reminders aim to keep clients continuously informed about their pet’s health-related information.
 
-## ## Complementary System:
+### Complementary System:
 A web-based application developed to extend the functionalities of the existing ERP (OKVet). It focuses on user interaction, clinical follow-up, reminder automation, and customer relationship management, without replacing or duplicating the core responsibilities of the ERP.
 
-## ## End User:
+### End User:
 Any person who directly interacts with the system to perform tasks or access information. In this project, end users include veterinarians, administrative staff, and clients (pet owners), each with different permissions and usage objectives.
 
-## ## Administrator:
+### Administrator:
 A user with elevated permissions responsible for managing system configurations, user roles, access control, and monitoring the correct operation of the complementary system. The administrator does not replace clinical or administrative roles but ensures system availability and security.
 
-## ## Veterinarian / Doctor:
+### Veterinarian / Doctor:
 A professional user responsible for providing medical care to pets. This user accesses medical records, reviews exams, updates clinical information, and performs follow-up activities through the complementary system, while all data is stored and validated by OKVet.
 
-## ## Client (Pet Owner):
+### Client (Pet Owner):
 The owner or caretaker of a pet receiving veterinary services. Clients interact indirectly with the system through notifications, reminders, and informational content related to their pets, such as appointments, vaccinations, and medical check-ups.
 
 ## 2. Needs Determination
