@@ -35,11 +35,13 @@ The proposed system is intended for the following types of end users:
 
 * Clients (pet owners), who interact with the system mainly through automated reminders and notifications, receiving information related to appointments, vaccinations, and periodic medical check-ups for their pets.
 
-Usage Context
+---
+#### Usage Context
 
 The system will be used within the daily operational environment of the AN Exóticos veterinary clinic, both during on-site medical consultations and administrative activities, as well as remotely by staff when reviewing information or managing appointments. Clients will interact with the system primarily outside the clinic through web-based notifications and reminders.
 
-Interacting Software Systems
+---
+#### Interacting Software Systems
 
 The solution will interact with the following software systems:
 
@@ -49,7 +51,8 @@ The solution will interact with the following software systems:
 
 * External communication services, such as email servers and WhatsApp messaging services, used to deliver automated reminders and notifications to clients.
 
-Required Hardware Elements
+---
+#### Required Hardware Elements
 
 The system requires the following hardware components for its operation:
 
@@ -70,17 +73,17 @@ The complementary web system of AN Exóticos, functionally integrated with the v
 
 The general interaction flow will be as follows:
 
-Login and Access Control
+#### Login and Access Control
 
 All users must access the system through an authentication process using credentials.
 The system will validate the user’s role (administrator, doctor, assistant, or administrative staff) and, based on this role, will enable or restrict specific functionalities of the complementary system, ensuring secure and controlled access to information.
 
-Client and Pet Management
+#### Client and Pet Management
 
 If a client is not previously registered in the OKVet ERP, the doctor or authorized staff may register the client’s basic information through the complementary system, which will then be sent to OKVet for storage and validation.
 If the client already exists, the system will retrieve the information through the integration module and display it within the portal.
 
-Medical Record Consultation and Management
+#### Medical Record Consultation and Management
 
 Doctors will be able to access the pet’s digital medical record stored in OKVet through the complementary system, in order to support the medical care process.
 The medical record includes, among other elements:
@@ -111,13 +114,13 @@ The medical record includes, among other elements:
 
 Any modifications made by the doctor through the complementary system will be sent to OKVet to follow its standard validation and storage process, avoiding data duplication and ensuring clinical data integrity.
 
-Exam Registration and Visualization
+#### Exam Registration and Visualization
 
 Doctors may register and consult medical exams (laboratory tests, imaging, among others) through the complementary system.
 The system will allow attaching files or digital results and associating them with the corresponding medical record.
 All exam-related information will be stored and managed by OKVet, while the complementary system will facilitate visualization and consultation to support future diagnoses.
 
-Appointment Management and Reminder Automation
+#### Appointment Management and Reminder Automation
 
 The system will allow users to create, modify, and cancel medical appointments through the web portal.
 These actions will be synchronized with OKVet for official registration.
@@ -131,7 +134,7 @@ Additionally, the complementary system will automate the sending of reminders fo
 
 Reminders may be sent via email or WhatsApp notifications, improving communication with clients and reducing missed appointments.
 
-Administrative Processes
+#### Administrative Processes
 
 Administrative staff will be able to view information related to:
 
@@ -143,6 +146,7 @@ This information will be retrieved from OKVet, avoiding data duplication and all
 
 In this way, the system does not replace the existing ERP, but rather extends its capabilities, centralizing interaction with clinical and administrative information without altering the internal structure of OKVet.
 
+---
 ### 1.5 Glossary of Terms
 
 ### ERP (Enterprise Resource Planning):
@@ -175,6 +179,7 @@ A professional user responsible for providing medical care to pets. This user ac
 ### Client (Pet Owner):
 The owner or caretaker of a pet receiving veterinary services. Clients interact indirectly with the system through notifications, reminders, and informational content related to their pets, such as appointments, vaccinations, and medical check-ups.
 
+---
 ## 2. Needs Determination
 
 ### 2.1 Functional Requirements
