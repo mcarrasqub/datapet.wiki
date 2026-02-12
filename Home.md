@@ -19,5 +19,5 @@ i. [Retrospective 1](./Retrospective-1)
 
 ## 🛠️ Activities
 
-1. [Project Overview](./Project-Overview)
+1. [Project Generalities](./Project-Generalities)
 2. [Needs Determination](./Needs-Determination)
