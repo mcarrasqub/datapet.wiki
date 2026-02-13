@@ -1,6 +1,6 @@
 ## Welcome to the datapet wiki!
 
-
+☑️[Agreements with the Client](./Agreements-with-client)
 
 ---
 
