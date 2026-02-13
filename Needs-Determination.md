@@ -1,11 +1,18 @@
 ### 2.1 Functional Requirements
 
-Techniques for Requirements Elicitation must be used in order to identify the main functional requirements of the project.
+***
 
-The entire process must be documented, including:
-- Techniques used  
-- Participants involved  
-- Date when the activities were carried out  
+#### Techniques Used for Defining Functional Requirements
+
+To define the functional requirements of the complementary system, several techniques were applied, including document review, process analysis, role identification, and direct stakeholder validation.
+
+The document review allowed us to understand the operation of the existing ERP system and identify its limitations. Process analysis facilitated the identification of clinical and administrative workflows within the veterinary practice. Role identification helped define specific functionalities according to each type of user within the system.
+
+Additionally, we conducted an on-site visit to the veterinary clinic, where we met in person with the Product Owner. During this session, we presented our mockup to gather feedback and suggestions for improvement. This visit also enabled us to directly observe the clinic’s daily workflow, identify operational gaps, and detect areas for optimization.
+
+Finally, functional decomposition was applied to structure the requirements in a clear, verifiable manner aligned with the real needs and operational context of the veterinary practice.
+
+***
 
 #### FR-001 – User Authentication
 
