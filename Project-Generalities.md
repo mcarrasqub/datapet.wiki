@@ -41,7 +41,7 @@ This system will:
 
 | Name | Email | Photo | Rol |
 |------|----------------------|------|-----|
-| Mariana Carrasquilla | mcarrasqub@eafit.edu.co | ![](ruta/imagen.png) | Scrum Master and developer |
+| Mariana Carrasquilla | mcarrasqub@eafit.edu.co | ![fotoMari](https://github.com/user-attachments/assets/59a724a4-d15e-4b84-8d85-165368351952) | Scrum Master and developer |
 | David García | dgarciaz1@eafit.edu.co | ![](ruta/imagen.png) | Developer |
 | Juan Manuel Gallo | jmgallol@eafit.edu.co | ![](ruta/imagen.png) | Developer |
 | Samuel Llano | sllanom@eafit.edu.co | ![](ruta/imagen.png) | Developer |
@@ -185,46 +185,46 @@ Reminders may be sent via email or WhatsApp notifications, improving communicati
 ---
 ### 1.5 Glossary of Terms
 
-### ERP (Enterprise Resource Planning)
+#### ERP (Enterprise Resource Planning)
 
 A system that manages operational and administrative processes such as billing, inventory, appointments, and internal workflows.
 
-### CRM (Customer Relationship Management)
+#### CRM (Customer Relationship Management)
 
 A system that manages client interaction, communication, follow-up, and service personalization.
 
-### Hybrid ERP-CRM System
+#### Hybrid ERP-CRM System
 
 A platform that integrates operational management and customer relationship functionalities into a single unified system.
 
-### Medical Record
+#### Medical Record
 
 A structured digital document that stores all medical information related to a patient over time.
 
-### Exotic Species
+#### Exotic Species
 
 Non-conventional animals that require specialized medical treatment and flexible clinical tracking structures.
 
-### User Roles
+#### User Roles
 
 Defined access levels that determine what each type of user can see or modify in the system.
 
-### Client Portal
+#### Client Portal
 
 A secure web interface where pet owners can monitor their pet’s medical progress and receive notifications.
 
-### Automated Reminders:
+#### Automated Reminders:
 Scheduled notifications for appointments, vaccinations, and check-ups. These reminders aim to keep clients continuously informed about their pet’s health-related information.
 
-### End User:
+#### End User:
 Any person who directly interacts with the system to perform tasks or access information. In this project, end users include veterinarians, administrative staff, and clients (pet owners), each with different permissions and usage objectives.
 
-### Administrator:
+#### Administrator:
 A user with elevated permissions responsible for managing system configurations, user roles, access control, and monitoring the correct operation of the complementary system. The administrator does not replace clinical or administrative roles but ensures system availability and security.
 
-### Veterinarian / Doctor:
+#### Veterinarian / Doctor:
 A professional user responsible for providing medical care to pets. This user accesses medical records, reviews exams, updates clinical information, and performs follow-up activities through the complementary system.
 
-### Client (Pet Owner):
+#### Client (Pet Owner):
 The owner or caretaker of a pet receiving veterinary services. Clients interact indirectly with the system through notifications, reminders, and informational content related to their pets, such as appointments, vaccinations, and medical check-ups.
 
