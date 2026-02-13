@@ -62,6 +62,7 @@ The proposed system is intended for the following types of end users:
 #### Usage Context
 
 The system will be used on-site during medical consultations, in administrative offices for operational management, remotely by clients through a secure web portal, possibly on mobile devices for notifications and quick access.
+
 ---
 #### Interacting Software Systems
 
