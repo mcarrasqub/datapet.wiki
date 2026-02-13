@@ -41,10 +41,10 @@ This system will:
 
 | Name | Email | Photo | Rol |
 |------|----------------------|------|-----|
-| Mariana Carrasquilla | mcarrasqub@eafit.edu.co | ![fotoMari](https://github.com/user-attachments/assets/59a724a4-d15e-4b84-8d85-165368351952) | Scrum Master and developer |
-| David García | dgarciaz1@eafit.edu.co | ![](ruta/imagen.png) | Developer |
-| Juan Manuel Gallo | jmgallol@eafit.edu.co | ![](ruta/imagen.png) | Developer |
-| Samuel Llano | sllanom@eafit.edu.co | ![](ruta/imagen.png) | Developer |
+| Mariana Carrasquilla | mcarrasqub@eafit.edu.co |<img src= "https://github.com/user-attachments/assets/59a724a4-d15e-4b84-8d85-165368351952" width=30% height=30%>| Scrum Master and developer |
+| David García | dgarciaz1@eafit.edu.co | <img src= "" width=30% height=30%> | Developer |
+| Juan Manuel Gallo | jmgallol@eafit.edu.co | <img src= "https://github.com/user-attachments/assets/f600b3d1-f1ed-4a1a-ac45-f7cd588ed387" width=30% height=30%> | Developer |
+| Samuel Llano | sllanom@eafit.edu.co | <img src= "" width=30% height=30%> | Developer |
 
 ---
 
