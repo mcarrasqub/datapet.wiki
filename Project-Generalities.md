@@ -1,7 +1,7 @@
 
 ### 1.1 Problem Description and Software Solution
 
-A.N Hospital Veterinario currently uses the ERP system OKVet to manage its clinical and administrative processes. However, this system does not fully adapt to the operational reality of the clinic.
+A.N Exóticos currently uses the ERP system OKVet to manage its clinical and administrative processes. However, this system does not fully adapt to the operational reality of the clinic.
 
 OKVet is mainly designed for conventional veterinary practices that focus on common pets such as dogs and cats. In contrast, A.N Hospital Veterinario specializes in non-conventional and exotic animals, which require different medical tracking structures, flexible clinical records, and customized follow-up processes.
 
