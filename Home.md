@@ -21,3 +21,4 @@ i. [Retrospective 1](./Retrospective-1)
 
 1. [Project Generalities](./Project-Generalities)
 2. [Needs Determination](./Needs-Determination)
+3. [Architectural Design](./Architectural-Design)
