@@ -42,3 +42,5 @@ Represents a scheduled consultation between the doctor and the pet. It allows th
 Represents the medications or procedures prescribed by the doctor for the pet.
 ###  Reminder
 Represents an automatic notification sent to the client regarding appointments, vaccinations, or checkups.
+
+<img width="1291" height="1024" alt="DataPet drawio" src="https://github.com/user-attachments/assets/edc9a729-8a8e-48f7-94a7-c2194eeaeb1a" />
