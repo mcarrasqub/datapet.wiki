@@ -18,4 +18,5 @@ ii.[Weekly 2: 2026-02-14](./Weekly-2:-2026‐02‐14)
 
 1. [Project Generalities](./Project-Generalities)
 2. [Needs Determination](./Needs-Determination)
-3. [Architectural Design](./Architectural-Design)
+3. [User Story Mapping](./User-Story-Mapping)
+4. [Architectural Design](./Architectural-Design)
