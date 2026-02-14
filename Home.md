@@ -9,6 +9,7 @@
 ### 1. Weekly meetings
 
 i. [Weekly 1: 2026-02-02](./Weekly-1:-2026‐02‐02)  
+ii.[Weekly 2: 2026-02-14](./Weekly-2:-2026‐02‐14) 
 
 
 ### 2. Retrospective
