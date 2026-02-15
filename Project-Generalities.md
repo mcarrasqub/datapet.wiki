@@ -42,9 +42,9 @@ This system will:
 | Name | Email | Photo | Rol |
 |------|----------------------|------|-----|
 | Mariana Carrasquilla | mcarrasqub@eafit.edu.co |<img src= "https://github.com/user-attachments/assets/59a724a4-d15e-4b84-8d85-165368351952" width=30% height=30%>| Scrum Master and developer |
-| David García | dgarciaz1@eafit.edu.co | <img src= "" width=30% height=30%> | Developer |
+| David García | dgarciaz1@eafit.edu.co | <img src= "https://github.com/user-attachments/assets/6f939714-20fd-4433-b26f-ba33c294c1ec" width=30% height=30%> | Developer |
 | Juan Manuel Gallo | jmgallol@eafit.edu.co | <img src= "https://github.com/user-attachments/assets/f600b3d1-f1ed-4a1a-ac45-f7cd588ed387" width=30% height=30%> | Developer |
-| Samuel Llano | sllanom@eafit.edu.co | <img src= "" width=30% height=30%> | Developer |
+| Samuel Llano | sllanom@eafit.edu.co | <img src= "https://github.com/user-attachments/assets/afe98f29-74d6-48dc-af7c-eca74350b6e1" width=30% height=30%> | Developer |
 
 ---
 
@@ -90,7 +90,6 @@ The system requires the following hardware components for its operation:
 * A server or cloud infrastructure.
 
 Internet connectivity, required for accessing the web system, synchronizing information with OKVet, and sending notifications.
-> **Recomendación:** Elaborar un diagrama de contexto para representar gráficamente estas interacciones.
 
 ---
 
