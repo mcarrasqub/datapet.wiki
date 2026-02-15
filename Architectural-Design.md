@@ -284,5 +284,6 @@ The system follows a **microservices architecture** where each component has wel
 - **Technological flexibility**: Each service can use the most appropriate technology
 - **Ease of deployment**: Independent deployments per service
 
-<img width="961" height="661" alt="image" src="https://github.com/user-attachments/assets/bcf3ed7e-06fe-4737-897a-84c5d8baf9f7" />
+<img width="944" height="665" alt="image" src="https://github.com/user-attachments/assets/e0c3ec24-fa1f-4f53-b992-2ebabe14710d" />
+
 
