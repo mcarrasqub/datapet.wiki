@@ -109,21 +109,23 @@ Represents an automatic notification sent to the client regarding appointments, 
 ---
 
 ### Appointment Service
-**Description:** Service dedicated to managing medical appointments. Allows creating, modifying, canceling, and querying appointments between doctors and pets.
+**Description:** Service dedicated to managing medical appointments through WhatsApp integration. Allows creating, modifying, canceling, and querying appointments between doctors and pets via WhatsApp messaging.
 
 **Responsibilities:**
-- Create and schedule medical appointments
+- Process appointment requests received via WhatsApp
 - Validate schedule availability
 - Manage doctor calendars
 - Update appointment status (pending, confirmed, completed, canceled)
-- Notify appointment changes
+- Send appointment confirmations through WhatsApp
 - Query appointment history
+- Parse and interpret WhatsApp messages for appointment creation
 
 **Proposed Technologies:**
 - **Node.js/Python/Java**: Microservice language
 - **PostgreSQL** or **MySQL**: Relational database for storage
 - **Redis**: Cache for schedule availability
-- **Calendar API**: Integration with external calendars (optional)
+- **WhatsApp Business API**: Integration for receiving and processing messages
+- **NLP Library** (Dialogflow, Wit.ai, or Rasa): Natural language processing for message interpretation
 
 ---
 
@@ -242,17 +244,21 @@ Represents an automatic notification sent to the client regarding appointments, 
 ## External Services
 
 ### WhatsApp API
-**Description:** External API used by the Reminder Service to send notifications and reminders to clients through WhatsApp.
+**Description:** External API used by the Reminder Service and Appointment Service to send notifications, reminders, and process appointment requests from clients through WhatsApp.
 
 **Responsibilities:**
 - Send text messages through WhatsApp
+- Receive and process incoming messages
 - Manage delivery confirmation
 - Handle approved message templates
+- Process appointment booking requests
+- Send appointment confirmations and updates
 
 **Proposed Technologies:**
 - **Twilio API for WhatsApp**: Robust commercial service
 - **WhatsApp Business API**: Official Meta API
 - **Baileys**: Open-source library for WhatsApp Web
+- **Webhooks**: For receiving incoming messages
 
 ---
 
