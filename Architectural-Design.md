@@ -121,11 +121,7 @@ Represents an automatic notification sent to the client regarding appointments, 
 - Parse and interpret WhatsApp messages for appointment creation
 
 **Proposed Technologies:**
-- **Node.js/Python/Java**: Microservice language
-- **PostgreSQL** or **MySQL**: Relational database for storage
-- **Redis**: Cache for schedule availability
 - **WhatsApp Business API**: Integration for receiving and processing messages
-- **NLP Library** (Dialogflow, Wit.ai, or Rasa): Natural language processing for message interpretation
 
 ---
 
