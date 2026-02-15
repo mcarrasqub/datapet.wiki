@@ -2,6 +2,10 @@
 
 ☑️[Agreements with the Client](./Agreements-with-client)
 
+☑️Backlog: https://github.com/users/mcarrasqub/projects/4
+
+☑️Mockups: https://turn-flaky-47378656.figma.site
+
 ---
 
 ## 📝 Reports
