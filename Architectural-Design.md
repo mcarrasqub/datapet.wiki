@@ -44,3 +44,244 @@ Represents the medications or procedures prescribed by the doctor for the pet.
 Represents an automatic notification sent to the client regarding appointments, vaccinations, or checkups.
 
 <img width="1291" height="1024" alt="DataPet drawio" src="https://github.com/user-attachments/assets/edc9a729-8a8e-48f7-94a7-c2194eeaeb1a" />
+
+
+# Component Description
+
+## System Components
+
+### Frontend
+**Description:** User interface that enables interaction between users (administrators, doctors, and clients) and the system. Provides the necessary views and forms to manage users, pets, medical appointments, clinical records, and other functionalities of the veterinary system.
+
+**Responsibilities:**
+- Render user interfaces
+- Validate client-side input data
+- Communicate with the Backend API through HTTP requests
+- Manage application state in the browser
+- Provide an intuitive and responsive user experience
+
+**Proposed Technologies:**
+- **React.js** or **Vue.js**: JavaScript framework for building dynamic user interfaces
+- **HTML5/CSS3**: Page structure and styles
+- **Tailwind CSS** or **Bootstrap**: CSS framework for responsive design
+- **Axios**: HTTP client for backend communication
+- **React Router** or **Vue Router**: Route management in the application
+
+---
+
+### Backend API
+**Description:** Central system component that contains business logic and coordinates communication between different services. Acts as an intermediary between the frontend and specialized services (Auth Service, Appointment Service, User Management, Clinical Records Service, File Storage Service, Reminder Service).
+
+**Responsibilities:**
+- Expose RESTful endpoints for CRUD operations
+- Validate and process frontend requests
+- Coordinate calls to specialized services
+- Apply business rules
+- Manage transactions and data consistency
+- Handle errors and exceptions
+
+**Proposed Technologies:**
+- **Node.js** with **Express.js**: Runtime environment and web framework
+- **Python** with **FastAPI** or **Django REST Framework**: Alternative for robust APIs
+- **Java** with **Spring Boot**: For enterprise architectures
+- **JWT (JSON Web Tokens)**: For session management and authentication
+- **Swagger/OpenAPI**: API documentation
+
+---
+
+### Auth Service
+**Description:** Service specialized in user authentication and authorization. Manages login, registration, access tokens, and role-based permissions (Administrator, Doctor, Client).
+
+**Responsibilities:**
+- Authenticate user credentials
+- Generate and validate access tokens (JWT)
+- Manage roles and permissions
+- Implement Role-Based Access Control (RBAC)
+- Handle password recovery
+- Log access attempts
+
+**Proposed Technologies:**
+- **JWT (JSON Web Tokens)**: Authentication tokens
+- **bcrypt** or **Argon2**: Secure password hashing
+- **OAuth 2.0**: Authorization protocol
+- **Passport.js** (Node.js) or **Spring Security** (Java): Authentication middleware
+
+---
+
+### Appointment Service
+**Description:** Service dedicated to managing medical appointments. Allows creating, modifying, canceling, and querying appointments between doctors and pets.
+
+**Responsibilities:**
+- Create and schedule medical appointments
+- Validate schedule availability
+- Manage doctor calendars
+- Update appointment status (pending, confirmed, completed, canceled)
+- Notify appointment changes
+- Query appointment history
+
+**Proposed Technologies:**
+- **Node.js/Python/Java**: Microservice language
+- **PostgreSQL** or **MySQL**: Relational database for storage
+- **Redis**: Cache for schedule availability
+- **Calendar API**: Integration with external calendars (optional)
+
+---
+
+### User Management
+**Description:** Service responsible for managing user and client information and profiles. Handles CRUD operations on system users.
+
+**Responsibilities:**
+- Create, read, update, and delete users
+- Manage administrator, doctor, and client profiles
+- Maintain personal and contact information
+- Validate user data
+- Manage relationships between clients and pets
+
+**Proposed Technologies:**
+- **Node.js/Python/Java**: Microservice language
+- **PostgreSQL** or **MongoDB**: Database for user information
+- **Express Validator** or **Joi**: Data validation
+
+---
+
+### Clinical Records Service
+**Description:** Service specialized in managing pet medical records. Handles diagnoses, treatments, vaccines, medical exams, and clinical observations.
+
+**Responsibilities:**
+- Create and update medical histories
+- Register diagnoses and treatments
+- Manage vaccine information
+- Store medical exam results
+- Maintain observations and clinical follow-ups
+- Generate medical reports
+- Control access to sensitive information
+
+**Proposed Technologies:**
+- **Node.js/Python/Java**: Microservice language
+- **PostgreSQL**: Relational database for structured records
+- **Elasticsearch**: Advanced search for medical records (optional)
+
+---
+
+### File Storage Service
+**Description:** Service dedicated to storing and managing files related to the system, such as pet images, exam results, medical documents, and other attachments.
+
+**Responsibilities:**
+- Store files in the cloud
+- Generate file access URLs
+- Manage file access permissions
+- Validate file type and size
+- Optimize images
+- Delete obsolete files
+
+**Proposed Technologies:**
+- **AWS S3** or **Google Cloud Storage**: Cloud storage
+- **Azure Blob Storage**: Microsoft alternative
+- **MinIO**: Open-source S3-compatible solution
+- **Multer** (Node.js): Middleware for file uploads
+- **Sharp** or **Pillow**: Image processing
+
+---
+
+### Reminder Service
+**Description:** Service responsible for sending automatic reminders to clients about scheduled appointments, pending vaccines, medical checkups, and other important events related to their pets.
+
+**Responsibilities:**
+- Schedule automatic reminders
+- Generate event-based notifications
+- Send messages through WhatsApp and Email
+- Manage message templates
+- Log sent notifications
+- Handle retries in case of failure
+
+**Proposed Technologies:**
+- **Node.js/Python**: Microservice language
+- **Cron Jobs** or **Bull Queue**: Task scheduling
+- **Node-cron** or **Celery**: Scheduled task management
+- **Redis**: Message queue and cache
+
+---
+
+### Database
+**Description:** Persistent storage component that contains all structured system information, including users, clients, pets, appointments, medical records, and configurations.
+
+**Responsibilities:**
+- Store data persistently
+- Guarantee referential integrity
+- Optimize queries through indexes
+- Perform periodic backups
+- Manage ACID transactions
+- Scale according to demand
+
+**Proposed Technologies:**
+- **PostgreSQL**: Robust open-source relational database
+- **MySQL**: Popular and widely supported alternative
+- **MongoDB**: NoSQL database for unstructured data (optional)
+- **Redis**: In-memory database for caching
+
+---
+
+### Cloud Storage
+**Description:** Cloud storage service that hosts multimedia files and documents generated by the File Storage Service.
+
+**Responsibilities:**
+- Provide scalable storage
+- Guarantee file availability and durability
+- Manage data redundancy
+- Provide secure access through signed URLs
+- Optimize storage costs
+
+**Proposed Technologies:**
+- **AWS S3**: Amazon storage service
+- **Google Cloud Storage**: Google Cloud Platform service
+- **Azure Blob Storage**: Microsoft Azure service
+- **Cloudinary**: Platform specialized in image and video management
+
+---
+
+## External Services
+
+### WhatsApp API
+**Description:** External API used by the Reminder Service to send notifications and reminders to clients through WhatsApp.
+
+**Responsibilities:**
+- Send text messages through WhatsApp
+- Manage delivery confirmation
+- Handle approved message templates
+
+**Proposed Technologies:**
+- **Twilio API for WhatsApp**: Robust commercial service
+- **WhatsApp Business API**: Official Meta API
+- **Baileys**: Open-source library for WhatsApp Web
+
+---
+
+### Email Server
+**Description:** Email server used by the Reminder Service to send notifications, confirmations, and reminders to clients via email.
+
+**Responsibilities:**
+- Send transactional emails
+- Manage email templates
+- Track email delivery
+- Handle bounces and errors
+
+**Proposed Technologies:**
+- **SendGrid**: Transactional email service
+- **Amazon SES**: AWS Simple Email Service
+- **Mailgun**: Email platform for developers
+- **Nodemailer** (Node.js): Library for sending emails
+- **SMTP**: Standard email sending protocol
+
+---
+
+## General Architecture
+
+The system follows a **microservices architecture** where each component has well-defined responsibilities and communicates through REST APIs. This architecture provides:
+
+- **Scalability**: Each service can scale independently
+- **Maintainability**: Changes in one service do not affect others
+- **Resilience**: Failure in one service does not compromise the entire system
+- **Technological flexibility**: Each service can use the most appropriate technology
+- **Ease of deployment**: Independent deployments per service
+
+
