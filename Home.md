@@ -20,7 +20,12 @@ ii.[Weekly 2: 2026-02-14](./Weekly-2:-2026‐02‐14)
 
 ## 🛠️ Activities
 
+### SPRINT 0
 1. [Project Generalities](./Project-Generalities)
 2. [Needs Determination](./Needs-Determination)
 3. [User Story Mapping](./User-Story-Mapping)
 4. [Architectural Design](./Architectural-Design)
+
+### SPRINT 1
+5. [Business Case](./Business-Case)
+6. [Functional Test Case Design](./Functional-Test-Case-Design)
