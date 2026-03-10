@@ -1,4 +1,4 @@
-# Business Description
+# 1. Business Description
 ##  1.1 Business Description
 AN Veterinary Hospital is a specialized center dedicated to the care, treatment, and follow-up of exotic animals, offering medical services, guidance, and support to the owners of this type of pet.
 Currently, the administrative management of the business presents several important challenges:
@@ -56,7 +56,9 @@ The Sprint 1 MVP lays the foundation for incorporating additional functionalitie
 
 * Medical records.
 
-# Market Analysis
+***
+
+# 2. Market Analysis
 ## 2.1 Market Research
 The DataPet project arises from the need to improve clinical and administrative management in veterinary clinics specialized in exotic animals, a sector that has grown in recent years due to the increasing number of people adopting pets such as reptiles, birds, rodents, amphibians, and small mammals.
 Currently, many veterinary clinics still manage a large portion of their information through manual records, spreadsheets, or poorly integrated systems. This situation generates problems such as:
@@ -164,7 +166,7 @@ DataPet will allow clients to:
 * Stay informed about the health status of their animals
 
 
-### 2.3 Target Clients
+## 2.3 Target Clients
 The primary target clients of DataPet are veterinary clinics specialized in exotic animals that require technological tools to optimize the management of patients, staff, and clients.
 This type of clinic usually manages complex information related to different animal species, specialized treatments, and continuous patient follow-up. For this reason, they need systems that allow them to efficiently organize clinical and administrative data.
 DataPet aims to address this need through a platform that centralizes information and facilitates the work of the different actors involved in veterinary services.
@@ -181,3 +183,50 @@ Among the main benefits offered by the system are:
 
 Additionally, the system allows each user to access only the functionalities corresponding to their role (Administrator, Doctor, or Client), which improves information security and optimizes the workflow within the clinic.
 This also generates important insights about user behavior and preferences, since it allows the analysis of how doctors interact with the system, which functionalities they use most frequently, and how clients receive and respond to medical recommendations or reminders sent by the clinic.
+
+
+***
+
+# 3. Product or Service
+
+## 3.1 Product / Service Description
+
+The proposed product is a web-based system that integrates ERP and CRM functionalities, designed specifically for A.N Hospital Veterinario, a clinic that specializes in exotic and non-conventional animals.
+
+Currently, the clinic uses the system OKVet. However, this system does not fully meet its needs because it is mainly designed for veterinary clinics that work with common pets such as dogs and cats. This creates several issues, such as the use of manual processes, limited flexibility in medical records, and difficulties in properly tracking exotic species.
+
+The proposed system aims to solve these problems by providing a platform that centralizes clinical, administrative, and client information in a single system.
+
+Some of the main features of the system include:
+
+- User management and access control, where each user logs in with credentials and has permissions according to their role (administrator, veterinarian or administrative staff).
+
+- Client and pet management, allowing the registration of owner information and pet data such as species, age, weight, and biological characteristics.
+
+- Flexible digital medical records, which can be adapted to different species, especially exotic animals.
+
+- Medical exam registration, allowing veterinarians to upload results, images, or reports associated with each patient.
+
+- Appointment management, where users can create, modify, or cancel appointments.
+
+- Automated reminders, sent via email or WhatsApp for appointments, vaccinations, or periodic check-ups.
+
+Through these features, the system helps replace manual processes, improve the organization of information, and facilitate proper medical follow-up for exotic animals, addressing the limitations currently experienced by the clinic with its existing system.
+
+## 3.2 Value Proposition
+
+The value proposition of the system is to provide a technological platform specifically designed for veterinary clinics that work with exotic animals, a segment that is not well supported by traditional veterinary management systems.
+
+The main value of this system is that it adapts to the real operational needs of A.N Hospital Veterinario, allowing more flexible management of clinical information for different species.
+
+Some of the key benefits for the clinic include:
+
+- Better medical follow-up for exotic animals, thanks to adaptable medical records.
+
+- Centralization of information, avoiding the need to use multiple systems or manual processes.
+
+- Improved efficiency in internal processes, by automating tasks such as appointment scheduling and reminders.
+
+- Better communication with clients, through automatic notifications about appointments and check-ups.
+
+Overall, the system aims to improve the clinic’s internal management and the quality of service provided to clients, by offering a technological solution that is better aligned with the way the hospital operates.
