@@ -139,11 +139,7 @@ This strategy helps maintain organized development, reduces merge conflicts, and
 
 ***
 
-## 4. Continuous Integration Pipeline
-
-***
-
-## 5. Security and Vulnerability Analysis
+## 4. Security and Vulnerability Analysis
 
 To ensure the security of the project and its dependencies, the repository uses GitHub Dependabot.
 
