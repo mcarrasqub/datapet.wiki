@@ -17,6 +17,7 @@ ii.[Weekly 2: 2026-02-14](./Weekly-2:-2026‐02‐14)
  
 ## Sprint 1 ceremonies
 [Ceremonies and meetings for sprint 1](./Ceremonies-and-meetings-for-Sprint-1)
+
 ---
 
 ## 🛠️ Activities
