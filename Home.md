@@ -6,6 +6,8 @@
 
 ☑️Mockups: https://turn-flaky-47378656.figma.site
 
+☑️DataPet Presentation: https://canva.link/dbgq5e0h70844cy
+
 ---
 
 ## 📝 Reports
