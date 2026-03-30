@@ -6,5 +6,5 @@ You can find the test cases in the Datapet backlog. When you click on a user sto
 **Example:**
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/cba17df7-461a-4e6e-8710-ff5c8d152e05" />
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/8f8a5ca1-41c1-46ab-93c6-60b283da2b9c" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2bd335ed-c392-48dc-9a1d-d9e9fb848407" />
 
