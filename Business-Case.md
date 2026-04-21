@@ -230,3 +230,110 @@ Some of the key benefits for the clinic include:
 - Better communication with clients, through automatic notifications about appointments and check-ups.
 
 Overall, the system aims to improve the clinic’s internal management and the quality of service provided to clients, by offering a technological solution that is better aligned with the way the hospital operates.
+
+***
+
+# 4. Finance
+
+## 4.1 Pre-operative Budget
+
+The pre-operative budget for the Data Pet project is estimated at $65,540,000 COP, considering a work team of **four** people over **four** months of development.
+
+| ITEM | UNIT | UNIT COST | QUANTITY | SUBTOTAL |
+| :--- | :--- | :--- | :--- | :--- |
+| PERSONNEL | month/person | $3,125,000 | 16 | $50,000,000 |
+| EQUIPMENT | unit | $2,000,000 | 4 | $8,000,000 |
+| DIGITAL ASSET LICENSES | package | $3,500,000 | 1 | $3,500,000 |
+| TRANSPORTATION | outing/meeting | $70,000 | 12 | $840,000 |
+| INTELLECTUAL PROPERTY REGISTRATION | process | $1,800,000 | 1 | $1,800,000 |
+| ADVERTISING | campaign | $700,000 | 2 | $1,400,000 |
+| **TOTAL** | | | | **$65,540,000** |
+
+* The highest investment category corresponds to personnel, as the project requires analysis, design, programming, testing, documentation, and system validation activities.
+* Costs associated with technological equipment, licenses, transportation, intellectual property registration, and basic advertising strategies for the initial product launch are also included.
+* This budget is an estimated projection that may vary according to the final scope of the project, the actual duration of development, and implementation needs.
+
+## 4.2 Fixed Costs
+
+For the operational stage of DataPet, monthly fixed costs are estimated at $5,150,000 COP.
+
+| Item | Monthly Value |
+| :--- | :--- |
+| Hosting and cloud server | $400,000 |
+| Maintenance and technical support | $2,500,000 |
+| Renewal of licenses and digital tools | $350,000 |
+| Internet and operating services | $200,000 |
+| Advertising and digital broadcasting | $500,000 |
+| Administration and operational management | $1,200,000 |
+| **Total monthly fixed costs** | **$5,150,000** |
+
+## 4.3 Variable Costs
+
+An approximate variable cost of $90,000 COP per client is projected.
+
+| Item | Value per unit or client |
+| :--- | :--- |
+| Additional support per client | $25,000 |
+| Additional storage of clinical information | $15,000 |
+| Automatic notifications and reminders | $10,000 |
+| Initial training or guidance per client | $40,000 |
+| **Estimated variable cost per client** | **$90,000** |
+[cite_start][cite: 10]
+
+* This structure allows for estimating the financial behavior of the project as the number of clients increases.
+
+---
+
+# 5. Risks
+
+## 5.1 Risk Inventory
+
+The DataPet risk inventory identifies possible events that could affect the system's development and operation.
+
+| Code | Risk | Description |
+| :--- | :--- | :--- |
+| R1 | Server downtime | The system may go out of service due to server or hosting failures. |
+| R2 | Data loss | Possible loss of client, pet, or clinical data due to database errors or technical failures. |
+| R3 | Unauthorized access | Risk of unauthorized users accessing sensitive information due to security flaws. |
+| R4 | Development delays | Delays due to poor time estimation or technical difficulties. |
+| R5 | Changes in requirements | Functional changes requested during development affecting time and costs. |
+| R6 | Production errors | Functionalities presenting failures during real use. |
+| R7 | Dependency on external services | Impact from failures in hosting, internet, APIs, or cloud storage |
+| R8 | Lack of user training | Operational errors due to incorrect system use by clinic staff. |
+| R9 | Technical incompatibility | Issues between browsers, devices, or software versions. |
+| R10 | Low system adoption | Sustainability risk if users do not perceive clear value. |
+
+* Early identification of these risks facilitates the definition of preventive and corrective actions.
+
+**Probability and Impact Matrix:** [Link to Diagram](https://app.diagrams.net/?src=about#G1jyYA4ilhXhvH2dHCDabrGPjszK-K5wfr#%7B%22pageId%22%3A%22jVO5NZMfdii4Vss6pIjj%22%7D)
+
+## 5.2 RACI Matrix
+
+| Activity | PO | SM | TL | Stakeholder | Dev/QA |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| 1. Identify risks | A | R | C | I | C |
+| 2. Analyze probability and impact | C | R | A | I | C |
+| 3. Prioritize risks | A | R | C | I | C |
+| 4. Define mitigation strategies | C | R | A | I | C |
+| 5. Implement mitigation actions | I | A | R | I | R |
+| 6. Monitor and update risks | C | R | A | I | C |
+| 7. Communicate risk status | A | R | C | I | I |
+
+## 5.3 Mitigation Strategies
+
+| Code | Risk | Mitigation Strategy |
+| :--- | :--- | :--- |
+| R1 | Server downtime | Hire reliable hosting, monitor availability, and define a restoration plan. |
+| R2 | Data loss | Perform periodic database backups and establish recovery mechanisms. |
+| R3 | Unauthorized access | Implement secure authentication, role control, and encryption. |
+| R4 | Development delays | Divide work by deliverables and perform weekly tracking. |
+| R5 | Changes in requirements | Clearly define scope and manage changes through approval. |
+| R6 | Production errors | Execute functional tests and maintain a pre-production environment. |
+| R7 | Dependency on external services | Select reliable providers and have alternatives for failures. |
+| R8 | Lack of user training | Create user guides and conduct initial training. |
+| R9 | Technical incompatibility | Test on different browsers and devices before release. |
+| R10 | Low system adoption | Design a friendly interface and show clear benefits. |
+
+---
+
+# 6. Usability Testing Protocol
