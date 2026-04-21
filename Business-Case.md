@@ -306,6 +306,8 @@ The DataPet risk inventory identifies possible events that could affect the syst
 
 **Probability and Impact Matrix:** [Link to Diagram](https://app.diagrams.net/?src=about#G1jyYA4ilhXhvH2dHCDabrGPjszK-K5wfr#%7B%22pageId%22%3A%22jVO5NZMfdii4Vss6pIjj%22%7D)
 
+<img width="742" height="702" alt="Matri" src="https://github.com/user-attachments/assets/64640fea-64fe-427d-a365-ef1abc905f65" />
+
 ## 5.2 RACI Matrix
 
 | Activity | PO | SM | TL | Stakeholder | Dev/QA |
