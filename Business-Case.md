@@ -278,7 +278,6 @@ An approximate variable cost of $90,000 COP per client is projected.
 | Automatic notifications and reminders | $10,000 |
 | Initial training or guidance per client | $40,000 |
 | **Estimated variable cost per client** | **$90,000** |
-[cite_start][cite: 10]
 
 * This structure allows for estimating the financial behavior of the project as the number of clients increases.
 
