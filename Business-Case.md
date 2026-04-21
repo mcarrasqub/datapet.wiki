@@ -336,3 +336,7 @@ The DataPet risk inventory identifies possible events that could affect the syst
 ---
 
 # 6. Usability Testing Protocol
+
+For the DataPet project, a usability testing protocol is proposed to evaluate how end users interact with the system. These tests focus on validating ease of use, interface comprehension, efficiency in task execution, and general user satisfaction.
+
+Note: In Sprint 2, only the planning of these tests will be performed; execution will take place during Sprint 3.
