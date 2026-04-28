@@ -342,3 +342,63 @@ The DataPet risk inventory identifies possible events that could affect the syst
 For the DataPet project, a usability testing protocol is proposed to evaluate how end users interact with the system. These tests focus on validating ease of use, interface comprehension, efficiency in task execution, and general user satisfaction.
 
 Note: In Sprint 2, only the planning of these tests will be performed; execution will take place during Sprint 3.
+
+## 6.1 General Protocol Planning
+
+| Element | Planning |
+| :--- | :--- |
+| **Objective** | To evaluate whether DataPet end-users can utilize the system easily, efficiently, and understandably to perform their primary tasks. |
+| **Participating Users** | Veterinary Administrator, Veterinarian (Doctor), and Client/Pet Owner. |
+| **Estimated Participants** | Between 3 and 6 representative users for each of the main system roles. |
+| **Modality** | Moderated tests, either in-person or virtual, with direct observation of system usage. |
+| **Execution Timeline** | Sprint 3 |
+| **Support Tools** | Functional prototype or navigable system version, stopwatch, observation form, and a brief satisfaction survey. |
+
+## 6.2 Tasks
+
+The proposed tasks represent real-world objectives that end-users would execute within the system.
+
+| Role | Task |
+| :--- | :--- |
+| **Administrator** | Log in and register a new staff member or system user. |
+| **Administrator** | Consult general information for registered pets or clients. |
+| **Doctor** | Search for a registered pet and review its medical history. |
+| **Doctor** | Register or update a medical consultation. |
+| **Client** | Log in and consult their pet's information. |
+| **Client** | Review appointments or information available on their profile. |
+
+These tasks were defined clearly and aligned with the main system flows to evaluate the actual utility of the solution for each user type.
+
+## 6.3 Hypotheses and Research Questions
+
+### Hypotheses
+* Users will be able to complete main tasks without external assistance.
+* Navigation between modules will be intuitive for the different roles.
+* System forms will be clear and easy to fill out.
+* Users will quickly identify core functions according to their role.
+* The overall experience will be satisfactory for end-users.
+
+### Research Questions
+* Do users easily understand the system's navigation structure?
+* Can they complete tasks without confusion or excessive errors?
+* Are the names of buttons, fields, and sections clear?
+* Are there unnecessary or confusing steps in the main flows?
+* How satisfied do users feel when interacting with DataPet?
+
+These hypotheses and questions are aligned with the proposed tasks and will provide relevant insights into the user experience.
+
+## 6.4 Evaluation Criteria
+
+For the usability tests, measurable criteria will be considered to objectively evaluate user interaction with the system.
+
+| Criterion | Measure |
+| :--- | :--- |
+| **Execution Time** | Time taken by the user to complete each task. |
+| **Success Rate** | Whether the task is completed correctly or not. |
+| **Error Rate** | Number of errors made during execution. |
+| **Need for Assistance** | Number of times the user requires support. |
+| **Satisfaction** | User rating upon completing the test. |
+
+The planning of these tests will validate whether DataPet is understandable, efficient, and user-friendly for its end-users. The information gathered during Sprint 3 will serve to detect interaction issues and propose improvements to the system's user experience.
+
+# 7. Automated Software Testing
