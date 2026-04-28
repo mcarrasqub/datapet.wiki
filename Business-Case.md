@@ -402,3 +402,17 @@ For the usability tests, measurable criteria will be considered to objectively e
 The planning of these tests will validate whether DataPet is understandable, efficient, and user-friendly for its end-users. The information gathered during Sprint 3 will serve to detect interaction issues and propose improvements to the system's user experience.
 
 # 7. Automated Software Testing
+
+### Automated Testing Strategy
+
+| Functionality | Test Type | Justification |
+| :--- | :--- | :--- |
+| **Authentication (Login)** | Scenario-based (Functionality) | Validates secure access via credentials, error handling for incorrect passwords, and ensures sensitive data is stored using encryption standards (BCrypt). |
+| **Access Control (RBAC)** | Security (Integration) | Essential for ensuring that each role (Admin, Doctor, Client) only accesses their designated modules, restricting administrative actions from unauthorized users to protect system integrity. |
+| **Vaccination Management** | Scenario-based (Functionality) | Validates that immunization records are accurate, enforcing business rules such as preventing a booster shot from being registered with a date prior to the current dose. |
+| **Appointment Management** | Scenario-based (Integration) | Validates the full creation and cancellation flow, ensuring the system automatically rejects overlapping schedules within the medical agenda. |
+| **Clinical Observations** | Scenario / Integration | Tests the doctor's ability to record patient progress with timestamps, guaranteeing that clinical history remains immutable and protected from deletion by clients. |
+| **Medical Agenda (Doctor Calendar)** | Scenario-based (Functionality) | Validates agenda privacy and rendering: ensures doctors can only view their own assigned appointments in daily and weekly calendar views. |
+| **Doctor Tasks Management** | Component Integration | Verifies automatic system synchronization (task generation upon exam upload) and status protection, preventing cross-editing of tasks between different doctors. |
+| **Medical Exam Uploads** | Scenario-based (Integration) | Ensures correct handling of physical files (PDFs) in storage and restricts viewing and downloading strictly to authorized actors (owners and medical staff). |
+| **Clinical Records** | Scenario-based (Functionality) | Validates the persistence of diagnoses and treatments in the database, verifying that the controller applies necessary validations to prevent incomplete records. |
