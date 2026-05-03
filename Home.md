@@ -30,7 +30,7 @@ ii.[Weekly 2: 2026-02-14](./Weekly-2:-2026‐02‐14)
 3. [User Story Mapping](./User-Story-Mapping)
 4. [Architectural Design](./Architectural-Design)
 
-### SPRINT 1
+### SPRINT 1 and 2
 5. [Business Case](./Business-Case)
 6. [Functional Test Case Design](./Functional-Test-Case-Design)
 7. [Software Quality](./Software-Quality)
