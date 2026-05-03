@@ -417,6 +417,6 @@ The planning of these tests will validate whether DataPet is understandable, eff
 | **Medical Exam Uploads** | Scenario-based (Integration) | Ensures correct handling of physical files (PDFs) in storage and restricts viewing and downloading strictly to authorized actors (owners and medical staff). |
 | **Clinical Records** | Scenario-based (Functionality) | Validates the persistence of diagnoses and treatments in the database, verifying that the controller applies necessary validations to prevent incomplete records. |
 
-we implemented automated testing for the project using SonarQube. These tests were programmed within the project, and SonarQube—connected directly to our repository—analyzed the reliability, coverage, and code quality. The results showed that only 60% of our code is covered by tests; however, the project performed exceptionally well in terms of security and reliability. Most importantly, the project currently has **ZERO BUGS**.
+we implemented automated testing for the project using SonarQube. These tests were programmed within the project, and SonarQube—connected directly to our repository—analyzed the reliability, coverage, and code quality. The results showed that only 65% of our code is covered by tests; however, the project performed exceptionally well in terms of security and reliability. Most importantly, the project currently has **ZERO BUGS**.
 
-<img width="1600" height="991" alt="image" src="https://github.com/user-attachments/assets/35602392-92b5-4dd5-b2e3-cd9116e494b8" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/35602392-92b5-4dd5-b2e3-cd9116e494b8" />
