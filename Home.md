@@ -20,7 +20,7 @@ ii.[Weekly 2: 2026-02-14](./Weekly-2:-2026‐02‐14)
 ## Sprint 1 ceremonies
 [Ceremonies and meetings for sprint 1](./Ceremonies-and-meetings-for-Sprint-1)
 
-"" Sprint 2 ceremonies
+## Sprint 2 ceremonies
 [Ceremonies for sprint 2](./Ceremonies-for-Sprint-2)
 
 ---
