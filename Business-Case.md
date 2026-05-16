@@ -337,86 +337,70 @@ The DataPet risk inventory identifies possible events that could affect the syst
 
 ---
 
-# 6. Usability Testing Protocol
+# 6. Project Viability
 
-For the DataPet project, a usability testing protocol is proposed to evaluate how end users interact with the system. These tests focus on validating ease of use, interface comprehension, efficiency in task execution, and general user satisfaction.
+## 6.1 Technical Viability
 
-Note: In Sprint 2, only the planning of these tests will be performed; execution will take place during Sprint 3.
+DataPet is technically viable because it has been developed as a web-based ERP + CRM system that centralizes clinical, administrative, and client information for A.N Hospital Veterinario. The solution uses role-based access control, allowing each type of user to access only the modules and information related to their responsibilities.
 
-## 6.1 General Protocol Planning
+From a technical perspective, the project has a clear structure based on the main roles of the system: Administrator, Doctor, and Client. This organization makes the platform easier to maintain, test, and scale in future versions. The system also supports important functionalities such as user authentication, client and pet management, medical records, appointment management, medical exam uploads, and automated reminders.
 
-| Element | Planning |
-| :--- | :--- |
-| **Objective** | To evaluate whether DataPet end-users can utilize the system easily, efficiently, and understandably to perform their primary tasks. |
-| **Participating Users** | Veterinary Administrator, Veterinarian (Doctor), and Client/Pet Owner. |
-| **Estimated Participants** | Between 3 and 6 representative users for each of the main system roles. |
-| **Modality** | Moderated tests, either in-person or virtual, with direct observation of system usage. |
-| **Execution Timeline** | Sprint 3 |
-| **Support Tools** | Functional prototype or navigable system version, stopwatch, observation form, and a brief satisfaction survey. |
+Additionally, the use of automated testing and code quality analysis contributes to the technical reliability of the product. SonarQube was connected to the project repository to analyze code quality, reliability, coverage, and security. Although the current test coverage is 65%, the analysis showed positive results in terms of security and reliability, including zero detected bugs at the time of the review.
 
-## 6.2 Tasks
+For these reasons, the project is technically viable, since the MVP demonstrates that the main system components can be implemented, integrated, tested, and improved over time.
 
-The proposed tasks represent real-world objectives that end-users would execute within the system.
+## 6.2 Operational Viability
 
-| Role | Task |
-| :--- | :--- |
-| **Administrator** | Log in and register a new staff member or system user. |
-| **Administrator** | Consult general information for registered pets or clients. |
-| **Doctor** | Search for a registered pet and review its medical history. |
-| **Doctor** | Register or update a medical consultation. |
-| **Client** | Log in and consult their pet's information. |
-| **Client** | Review appointments or information available on their profile. |
+DataPet is operationally viable because it directly addresses the needs identified in A.N Hospital Veterinario. The clinic currently faces challenges related to manual or dispersed information, lack of centralized medical records, difficulty consulting data quickly, and limited digital interaction with clients.
 
-These tasks were defined clearly and aligned with the main system flows to evaluate the actual utility of the solution for each user type.
+The system improves internal operations by centralizing client, pet, clinical, and administrative information in a single platform. This allows the clinic staff to reduce manual processes, access information faster, and improve the follow-up of exotic animal patients.
 
-## 6.3 Hypotheses and Research Questions
+The role-based structure also supports the daily workflow of the clinic. Administrators can manage users, staff, clients, and general information. Doctors can consult patients, review medical histories, register consultations, upload exams, and manage appointments. Clients can access relevant information about their pets, improving transparency and communication with the clinic.
 
-### Hypotheses
-* Users will be able to complete main tasks without external assistance.
-* Navigation between modules will be intuitive for the different roles.
-* System forms will be clear and easy to fill out.
-* Users will quickly identify core functions according to their role.
-* The overall experience will be satisfactory for end-users.
+Therefore, the project is operationally viable because it fits the real workflow of the veterinary hospital and supports the activities of its main users.
 
-### Research Questions
-* Do users easily understand the system's navigation structure?
-* Can they complete tasks without confusion or excessive errors?
-* Are the names of buttons, fields, and sections clear?
-* Are there unnecessary or confusing steps in the main flows?
-* How satisfied do users feel when interacting with DataPet?
+## 6.3 Economic Viability
 
-These hypotheses and questions are aligned with the proposed tasks and will provide relevant insights into the user experience.
+DataPet is economically viable because the estimated investment is justified by the operational benefits that the system can generate for the clinic. The pre-operative budget is estimated at $65,540,000 COP, considering personnel, equipment, licenses, transportation, intellectual property registration, and advertising.
 
-## 6.4 Evaluation Criteria
+The largest investment corresponds to personnel, which is expected in a software project that requires analysis, design, development, testing, documentation, and validation. The monthly fixed costs are estimated at $5,150,000 COP, while the variable cost per client is estimated at $90,000 COP.
 
-For the usability tests, measurable criteria will be considered to objectively evaluate user interaction with the system.
+Although the project requires initial and operational investment, the benefits can compensate these costs by improving the organization of information, reducing manual work, decreasing the risk of data loss, improving medical follow-up, and strengthening communication with clients.
 
-| Criterion | Measure |
-| :--- | :--- |
-| **Execution Time** | Time taken by the user to complete each task. |
-| **Success Rate** | Whether the task is completed correctly or not. |
-| **Error Rate** | Number of errors made during execution. |
-| **Need for Assistance** | Number of times the user requires support. |
-| **Satisfaction** | User rating upon completing the test. |
+The MVP allows the clinic to validate the value of the system before making larger investments in future functionalities. This makes the project financially reasonable and scalable.
 
-The planning of these tests will validate whether DataPet is understandable, efficient, and user-friendly for its end-users. The information gathered during Sprint 3 will serve to detect interaction issues and propose improvements to the system's user experience.
+## 6.4 Cost-Benefit Analysis
 
-# 7. Automated Software Testing
+The cost-benefit relationship of DataPet is positive because the system responds to a real operational need of A.N Hospital Veterinario. The project requires investment in development, infrastructure, support, and maintenance, but it provides important benefits for the clinic.
 
-### Automated Testing Strategy
+The main benefits include:
 
-| Functionality | Test Type | Justification |
-| :--- | :--- | :--- |
-| **Authentication (Login)** | Scenario-based (Functionality) | Validates secure access via credentials, error handling for incorrect passwords, and ensures sensitive data is stored using encryption standards (BCrypt). |
-| **Access Control (RBAC)** | Security (Integration) | Essential for ensuring that each role (Admin, Doctor, Client) only accesses their designated modules, restricting administrative actions from unauthorized users to protect system integrity. |
-| **Vaccination Management** | Scenario-based (Functionality) | Validates that immunization records are accurate, enforcing business rules such as preventing a booster shot from being registered with a date prior to the current dose. |
-| **Appointment Management** | Scenario-based (Integration) | Validates the full creation and cancellation flow, ensuring the system automatically rejects overlapping schedules within the medical agenda. |
-| **Clinical Observations** | Scenario / Integration | Tests the doctor's ability to record patient progress with timestamps, guaranteeing that clinical history remains immutable and protected from deletion by clients. |
-| **Medical Agenda (Doctor Calendar)** | Scenario-based (Functionality) | Validates agenda privacy and rendering: ensures doctors can only view their own assigned appointments in daily and weekly calendar views. |
-| **Doctor Tasks Management** | Component Integration | Verifies automatic system synchronization (task generation upon exam upload) and status protection, preventing cross-editing of tasks between different doctors. |
-| **Medical Exam Uploads** | Scenario-based (Integration) | Ensures correct handling of physical files (PDFs) in storage and restricts viewing and downloading strictly to authorized actors (owners and medical staff). |
-| **Clinical Records** | Scenario-based (Functionality) | Validates the persistence of diagnoses and treatments in the database, verifying that the controller applies necessary validations to prevent incomplete records. |
+- Centralization of clinical and administrative information.
+- Faster access to client and pet records.
+- Better medical follow-up for exotic animals.
+- Reduction of manual or dispersed processes.
+- Improved communication with clients.
+- Role-based access control and better information security.
+- A scalable technological base for future improvements.
 
-we implemented automated testing for the project using SonarQube. These tests were programmed within the project, and SonarQube—connected directly to our repository—analyzed the reliability, coverage, and code quality. The results showed that only 65% of our code is covered by tests; however, the project performed exceptionally well in terms of security and reliability. Most importantly, the project currently has **ZERO BUGS**.
+Considering these benefits, DataPet represents a valuable solution for the clinic because it improves internal efficiency and enhances the experience of both staff and clients.
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/35602392-92b5-4dd5-b2e3-cd9116e494b8" />
+## 6.5 General Viability Conclusion
+
+Based on the technical, operational, and economic analysis, DataPet is considered a viable project. The solution addresses a real need in A.N Hospital Veterinario by providing a centralized platform for managing clients, pets, medical records, appointments, and administrative information.
+
+Technically, the MVP demonstrates that the system can be implemented using a web-based architecture with role-based access control and automated testing support. Operationally, the platform fits the workflow of the clinic and supports the activities of administrators, doctors, and clients. Economically, the estimated costs are justified by the benefits obtained in terms of organization, efficiency, communication, and scalability.
+
+For these reasons, DataPet is a feasible and valuable solution that can continue evolving in future development stages.
+
+# 7. Final Conclusion
+
+DataPet is a technological solution designed to improve the clinical and administrative management of A.N Hospital Veterinario, especially considering the specific needs of exotic animal care. The project proposes an ERP + CRM system that centralizes information, improves access control, supports medical follow-up, and strengthens communication between the clinic and its clients.
+
+Throughout the development process, the project evolved from the identification of business needs to the creation of a functional MVP. The system includes key functionalities such as authentication, role-based access, user management, client and pet registration, medical records, appointment management, clinical observations, medical exam uploads, and client access to pet information.
+
+The final analysis shows that DataPet is viable from a technical, operational, and economic perspective. The project solves a real problem, provides value to the clinic, and establishes a scalable foundation for future improvements.
+
+In conclusion, DataPet represents a relevant and useful solution for A.N Hospital Veterinario, as it contributes to better organization, more efficient processes, improved clinical traceability, and a better experience for both veterinary staff and pet owners.
+
+
