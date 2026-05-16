@@ -149,6 +149,7 @@ The analysis showed the following general results:
 
 These results show that the project has a positive technical quality base. However, it is recommended to continue increasing automated test coverage in future iterations.
 
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/35602392-92b5-4dd5-b2e3-cd9116e494b8" />
 
 ---
 
