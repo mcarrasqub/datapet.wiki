@@ -75,6 +75,8 @@ Steps to access:
 
 The system will validate the credentials and redirect the user to the corresponding dashboard according to their role.
 
+<img width="496" height="572" alt="Captura de pantalla 2026-05-15 201958" src="https://github.com/user-attachments/assets/fe7c2c6a-6f22-4f98-a9b5-d200668be553" />
+
 ### 4.2 Access Validation
 
 Once the credentials are entered, Datapet verifies that the user exists in the system and has an assigned role.
@@ -100,6 +102,13 @@ For example:
 - The Doctor can access clinical and patient information.
 - The Client can consult information related to their pets.
 
+<img width="1500" height="500" alt="Captura de pantalla 2026-05-15 205100" src="https://github.com/user-attachments/assets/871d4948-2e44-4992-8ef5-e5a4bfa58960" />
+
+<img width="1500" height="500" alt="Captura de pantalla 2026-05-15 205537" src="https://github.com/user-attachments/assets/7b2ef249-410d-416e-9323-47f17d7c1235" />
+
+<img width="1500" height="500" alt="image" src="https://github.com/user-attachments/assets/90dbc4db-4e67-4080-9e49-fc869adf784c" />
+
+
 ## 6. System Use for the Administrator
 
 ### 6.1 User Management
@@ -113,6 +122,8 @@ Steps to consult users:
 3. Select the **Users** option.
 4. Review the list of registered users.
 5. Select a user to view, edit, or consult their information.
+
+<img width="1500" height="500" alt="Captura de pantalla 2026-05-15 205743" src="https://github.com/user-attachments/assets/66138ce8-8c25-4d7e-93d6-65f839e0052c" />
 
 ### 6.2 User Registration
 
@@ -134,6 +145,8 @@ Examples of roles that can be assigned:
 - Doctor.
 - Client.
 
+<img width="450" height="430" alt="Captura de pantalla 2026-05-15 205825" src="https://github.com/user-attachments/assets/ab584b9a-fd6d-42f6-8f0f-989a48638a99" />
+
 ### 6.3 Client Management
 
 The Administrator can consult or register information about the veterinary hospital’s clients. This information allows each owner to be linked to their respective pets.
@@ -146,9 +159,8 @@ Steps to consult clients:
 4. Select a client to consult their information.
 5. Verify associated data, such as name, contact information, and related pets.
 
-Suggested screenshot:
 
-`[Insert screenshot of the clients module]`
+<img width="1500" height="500" alt="Captura de pantalla 2026-05-15 205953" src="https://github.com/user-attachments/assets/d93f1a61-5706-4cc2-baef-6e93ea263810" />
 
 ### 6.4 Pet or Patient Management
 
@@ -163,6 +175,8 @@ Steps to register a pet:
 5. Click the **Save** button.
 
 The system will register the pet and associate it with the corresponding client.
+
+<img width="1500" height="500" alt="Captura de pantalla 2026-05-15 210040" src="https://github.com/user-attachments/assets/d8a24703-80ad-485a-ba38-0d65c277fe15" />
 
 ### 6.5 Administrative Information Consultation
 
@@ -191,6 +205,8 @@ Steps to consult patients:
 5. Select the pet to consult.
 6. Review the general information of the patient.
 
+<img width="1500" height="500" alt="Captura de pantalla 2026-05-15 210143" src="https://github.com/user-attachments/assets/786d1443-4b91-4140-a72d-d7a5c31e995a" />
+
 ### 7.2 Client Information Consultation
 
 The Doctor can consult basic information about the client who owns a pet. This allows them to know the contact information and the relationship between the owner and the patient.
@@ -213,6 +229,9 @@ Steps to consult a medical record:
 3. Select the corresponding pet.
 4. Review the registered clinical information.
 5. Consult available history, observations, treatments, or exams.
+
+<img width="1200" height="250" alt="Captura de pantalla 2026-05-15 210439" src="https://github.com/user-attachments/assets/1b4c33a6-df85-4e37-8cac-78a025c7251d" />
+
 
 ### 7.4 Registering or Updating Clinical Information
 
@@ -238,6 +257,9 @@ Examples of clinical information that can be registered:
 - Requested exams.
 - Recommendations for the owner.
 
+<img width="750" height="750" alt="Captura de pantalla 2026-05-15 210517" src="https://github.com/user-attachments/assets/f3e0d51e-ab54-4569-81d4-5a4d8b454a48" />
+
+
 ### 7.5 Treatment or Exam Consultation
 
 The Doctor can consult information related to treatments or exams associated with a pet. This allows follow-up on the patient’s progress.
@@ -250,9 +272,7 @@ Steps to consult treatments or exams:
 4. Review the registered information.
 5. Use this information as support for future consultations.
 
-Suggested screenshot:
-
-`[Insert screenshot of treatments or exams]`
+<img width="1200" height="700" alt="Captura de pantalla 2026-05-15 210649" src="https://github.com/user-attachments/assets/1e8ad7a9-3745-4abc-b2f0-04e7b61bf8f6" />
 
 ## 8. System Use for the Client
 
@@ -267,10 +287,6 @@ Steps to consult pets:
 3. Select the **My Pets** option or the corresponding option.
 4. Review the list of pets associated with the account.
 5. Select a pet to view more information.
-
-Suggested screenshot:
-
-`[Insert screenshot of the client pet view]`
 
 ### 8.2 Pet Information Consultation
 
@@ -294,9 +310,8 @@ Steps to consult the information:
 
 If incorrect information is found, contact the veterinary hospital or the administrator.
 
-Suggested screenshot:
 
-`[Insert screenshot of the pet detail]`
+<img width="900" height="350" alt="Captura de pantalla 2026-05-15 210806" src="https://github.com/user-attachments/assets/64e9012c-cb1c-4a15-9064-74134f06bc59" />
 
 ### 8.3 Consultation of Care-Related Information
 
@@ -308,10 +323,6 @@ Steps to consult this information:
 2. Look for the additional information, appointments, history, or recommendations section.
 3. Review the available information.
 4. Follow the instructions provided by the veterinary hospital.
-
-Suggested screenshot:
-
-`[Insert screenshot of additional pet information]`
 
 ## 9. Log Out
 
@@ -327,10 +338,6 @@ Steps to log out:
 Recommendation:
 
 Always log out when using Datapet from a shared or public computer.
-
-Suggested screenshot:
-
-`[Insert screenshot of the log out button]`
 
 ## 10. System Messages
 
