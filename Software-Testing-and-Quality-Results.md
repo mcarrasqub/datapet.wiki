@@ -29,7 +29,7 @@ The tests were performed with representative users of the main roles of the syst
 | Participant | Evaluated Role | Description |
 | :--- | :--- | :--- |
 | Ana María| Administrator | User responsible for administrative management and system supervision. |
-| Carlos | Doctor | User responsible for clinical and medical processes. |
+| Gabriela | Doctor | User responsible for clinical and medical processes. |
 | Alejo | Client | Pet owner who consults information about their pet. |
 
 ---
