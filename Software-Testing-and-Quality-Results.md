@@ -28,7 +28,7 @@ The tests were performed with representative users of the main roles of the syst
 
 | Participant | Evaluated Role | Description |
 | :--- | :--- | :--- |
-| Paola | Administrator | User responsible for administrative management and system supervision. |
+| Ana María| Administrator | User responsible for administrative management and system supervision. |
 | Carlos | Doctor | User responsible for clinical and medical processes. |
 | Alejo | Client | Pet owner who consults information about their pet. |
 
@@ -162,6 +162,10 @@ The following evidence should be attached to support the testing process:
 - Screenshots of automated test execution.
 - SonarQube report screenshot.
 - Repository evidence showing the implemented tests.
+
+
+<img width="350" height="450" alt="WhatsApp Image 2026-05-18 at 8 16 07 PM" src="https://github.com/user-attachments/assets/8ff9190a-b029-42f2-84a2-c61b9f9c2ea4" />
+
 
 ---
 
