@@ -141,7 +141,7 @@ To complement the validation process, SonarQube was used as a code quality analy
 
 The analysis showed the following general results:
 
-- Test coverage: **65%**
+- Test coverage: **80%**
 - Security performance: **Positive**
 - Reliability performance: **Positive**
 - Bugs detected: **0**
