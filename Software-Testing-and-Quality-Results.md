@@ -168,6 +168,9 @@ The following evidence should be attached to support the testing process:
 
 <img width="500" height="450" alt="Mari" src="https://github.com/user-attachments/assets/6aac4f0d-1813-4640-9041-cc1690c3b04a" />
 
+<img width="1204" height="1600" alt="WhatsApp Image 2026-05-18 at 21 23 32" src="https://github.com/user-attachments/assets/a9e31bbd-280d-4baf-85da-657b3f1cb1fb" />
+
+
 ---
 
 ## 13. General Conclusion
