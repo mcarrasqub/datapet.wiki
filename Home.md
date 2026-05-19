@@ -40,3 +40,4 @@ ii.[Weekly 2: 2026-02-14](./Weekly-2:-2026‐02‐14)
 
 ### SPRINT 3
 8. [Software Testing and Quality Results](./Software-Testing-and-Quality-Results)
+9. [User Manual](./User-Manual)
