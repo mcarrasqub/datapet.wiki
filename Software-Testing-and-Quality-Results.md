@@ -164,8 +164,9 @@ The following evidence should be attached to support the testing process:
 - Repository evidence showing the implemented tests.
 
 
-<img width="350" height="450" alt="WhatsApp Image 2026-05-18 at 8 16 07 PM" src="https://github.com/user-attachments/assets/8ff9190a-b029-42f2-84a2-c61b9f9c2ea4" />
+<img width="500" height="450" alt="WhatsApp Image 2026-05-18 at 8 16 07 PM" src="https://github.com/user-attachments/assets/8ff9190a-b029-42f2-84a2-c61b9f9c2ea4" />
 
+<img width="500" height="450" alt="Mari" src="https://github.com/user-attachments/assets/6aac4f0d-1813-4640-9041-cc1690c3b04a" />
 
 ---
 
