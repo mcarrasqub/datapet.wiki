@@ -170,6 +170,13 @@ The following evidence should be attached to support the testing process:
 
 <img width="500" height="450" alt="WhatsApp Image 2026-05-18 at 21 23 32" src="https://github.com/user-attachments/assets/a9e31bbd-280d-4baf-85da-657b3f1cb1fb" />
 
+<img width="500" height="450" alt="Llano1" src="https://github.com/user-attachments/assets/02759b3a-5342-45e0-a2cd-2ebee809b0fd" />
+
+<img width="500" height="450" alt="Llano2" src="https://github.com/user-attachments/assets/f722fc84-0dfd-466d-8ba6-65e2f990daa8" />
+
+<img width="500" height="450" alt="Llano3" src="https://github.com/user-attachments/assets/dda04ee0-b4da-4021-ba76-755fdfd006a1" />
+
+<img width="500" height="450" alt="Llano4" src="https://github.com/user-attachments/assets/41001729-483e-4021-9813-f6fd1ead4c5b" />
 
 ---
 
